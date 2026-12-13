@@ -5,7 +5,7 @@
 :root{--ink:#1f2421;--muted:#6b6650;--brand:#CE1126;--brand2:#4D5B23;--navy:#003F87;--bg:#f4efe2;--card:#fff;--line:#ddd3b8}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter",-apple-system,Segoe UI,Helvetica,Arial,sans-serif;line-height:1.6}
-.hero{background:linear-gradient(135deg,#003F87 0%,#2f4a3a 55%,#4D5B23 100%);color:#fff;padding:3.5rem 1.5rem 4.5rem;text-align:center;position:relative;overflow:hidden}
+.hero{background:#003F87;color:#fff;padding:3.5rem 1.5rem 4.5rem;text-align:center;position:relative;overflow:hidden}
 .hero:after{content:"";position:absolute;inset:auto -10% -60px -10%;height:120px;background:var(--bg);border-radius:50% 50% 0 0}
 .hero .eyebrow{letter-spacing:.2em;text-transform:uppercase;font-size:.8rem;opacity:.85}
 .hero h1{font-size:clamp(2rem,5vw,3.2rem);margin:.4rem 0;line-height:1.1;border:0;color:#fff}
@@ -17,7 +17,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter",-apple-s
 main{max-width:900px;margin:0 auto;padding:0 1rem 3rem}
 section.card{background:var(--card);border-radius:16px;padding:1.4rem 1.6rem;margin:1.4rem 0;box-shadow:0 2px 10px rgba(0,0,0,.05);border:1px solid var(--line)}
 h2{color:var(--navy);margin:0 0 .8rem;font-size:1.35rem;display:flex;align-items:center;gap:.5rem}
-h2:before{content:"";width:10px;height:22px;border-radius:4px;background:linear-gradient(var(--brand2),var(--brand))}
+h2:before{content:"";width:10px;height:22px;border-radius:4px;background:#003F87}
 h3{color:var(--brand);margin-top:1.4rem}
 table{border-collapse:separate;border-spacing:0;width:100%;margin:.6rem 0 1rem;font-size:.95rem;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 th,td{padding:.55rem .75rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
@@ -40,7 +40,7 @@ ol>li:before{content:counter(item);position:absolute;left:0;top:.05rem;width:1.7
 .results div{background:#ebe3cc;border-radius:12px;padding:.7rem;text-align:center}
 .results b{display:block;font-size:1.35rem;color:var(--brand)}
 .results span{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
-.results .profit{background:linear-gradient(135deg,#003F87,#4D5B23);color:#fff}.results .profit b,.results .profit span{color:#fff}
+.results .profit{background:#003F87;color:#fff}.results .profit b,.results .profit span{color:#fff}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:2rem 1rem}
 @media print{.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}section.card{box-shadow:none;break-inside:avoid}}
 </style></head><body>
